@@ -2,7 +2,8 @@
 
 Sistema de gestión de pedidos de un mayorista de productos libres de gluten (Sin TACC). Trabajo Práctico Integrador de Tecno3F.
 
-**Autores:** Victoria [Apellido] y Nahuel [Apellido].
+**Autores:**
+Velázquez Victoria, Dominguez Nahuel
 
 La consigna del trabajo está en [`trabajo final v2.pdf`](trabajo%20final%20v2.pdf).
 
